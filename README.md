@@ -6,25 +6,39 @@
 
 ## About
 
-I'm Atharv Dattatraya Pawar, a self-taught full-stack developer from India. I'm studying for a Bachelor of Commerce, and I learn to code by building things. Most of what I make runs on free tiers, which keeps me honest about what an app really needs.
+I'm Atharv Dattatraya Pawar, a self-taught full-stack developer from India. I'm in the third year of a Bachelor of Commerce, finishing in June 2027, and I learn to code by building things. Most of what I make runs on free tiers, which keeps me honest about what an app really needs.
+
+## Right now
+
+- Building **AP Note Pad**, a Windows 11 sticky-notes app, now at v0.3.7.
+- Contributing to **[LastWave-Native](https://github.com/Clash-Projects/LastWave-Native)**, an open-source Android music client: one fix merged, seven pull requests open for review.
 
 ## Selected work
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [GlobalPulse](https://github.com/atharvpawar16/GlobalPulse) | Real-time world-events dashboard. Reads 40+ live news and alert feeds, sorts each event by type, and pins them on a satellite map that refreshes itself. [Live](https://globalpulse-mdmw.onrender.com) | C#, ASP.NET Core, SignalR, PostgreSQL, Leaflet |
+| [GlobalPulse](https://github.com/atharvpawar16/GlobalPulse) | Real-time world-events dashboard. Reads 39 live news and alert feeds every five minutes, sorts each event by type, and pins them on a satellite map that refreshes itself. [Live](https://globalpulse-mdmw.onrender.com) | C#, ASP.NET Core, SignalR, PostgreSQL, Leaflet |
+| [AP Note Pad](https://github.com/atharvpawar16/AP-Note-Pad) | Windows 11 sticky notes that live on the desktop: frameless glass windows, one note per day, tick-box lists, a tray menu and rotating JSON backups. Per-user installer, no admin rights. [Releases](https://github.com/atharvpawar16/AP-Note-Pad/releases) | JavaScript, Electron, NSIS |
 | [ADP Chathouse](https://github.com/atharvpawar16/adpchathouse-app) | Android group chat with a terminal look. Anonymous rooms, real-time messaging, no phone number needed. [Web version](https://atharvpawar16.github.io/adpchathouse-app/) | Java, Android, Firebase |
 | [APDocs Studio](https://github.com/atharvpawar16/APDocsStudio) | Windows app for scanning, editing and exporting photos and PDFs, with OCR. Built on the open-source NAPS2 (GPL-2.0), with credit to its authors. [Site](https://apdocsstudio.netlify.app/) | C#, .NET |
 | [Fog Mirror](https://github.com/atharvpawar16/fog-mirror) | A fogged-up mirror in the browser that you wipe clear with a mouse, a finger, or your hand in front of the webcam. One HTML file. [Try it](https://fog-mirror-atharv.netlify.app) | JavaScript, Canvas, Hand tracking, Web Audio |
-| Atharv's Private Vault | Private cloud storage for my own photos and videos. Two-factor admin login, view-only guest access, expiring share links and fast previews. Private repository, no public link. | TypeScript, Next.js, Express |
+| Atharv's Private Vault | Private storage for my own photos and videos. Two-factor admin login, view-only guest access, expiring share links and fast previews. Private repository, no public link. | TypeScript, Next.js, Express |
 | EDITH | Windows tool that uses all of a PC's network connections at the same time, so downloads and online tasks run faster. Made for personal use; based on the open-source Plexo project (MIT). Private repository, no public link. | TypeScript, Windows, Networking |
-| MERLIN | Multi-cloud storage web app from a university project team I worked with. Joins several cloud storage accounts into one view, with file placement, duplicate removal, sync and recovery. Private repository, no public link. | TypeScript, React, Express, Prisma |
+| MERLIN | Storage app from a university project team I worked with. Joins several storage accounts into one view, with file placement, duplicate removal, sync and recovery. Private repository, no public link. | TypeScript, React, Express, Prisma |
+
+## Open source
+
+**[LastWave-Native](https://github.com/Clash-Projects/LastWave-Native)** is a Kotlin Android music client for YouTube Music with 5k+ stars on GitHub, licensed GPL-3.0. I started contributing in December 2026, mostly on playback and lyrics edge cases:
+
+- **Merged:** [a lyrics fix](https://github.com/Clash-Projects/LastWave-Native/pull/1019) that stops romanization from mangling lines that are already in Latin script, which had been drawing broken copies of English lines under the original text.
+- **Open for review:** album metadata that showed localized release types and play counts as artist names, scrobbles that were gated on a fixed 100 seconds instead of the real track length, session cookies leaking into exported backup files, CI that skipped most unit-test classes, build instructions that named the wrong SDK level and signing setup, and haptics failures that were silent instead of reported.
+- **Feature request:** [a DJ-style listening mode](https://github.com/Clash-Projects/LastWave-Native/issues/1029) for the audio and playback sheet.
 
 ## Stack
 
-**Languages** - C# · JavaScript · TypeScript · Java · HTML & CSS
+**Languages** - C# · JavaScript · TypeScript · Java · Python · HTML & CSS
 
-**Frameworks** - ASP.NET Core · SignalR · Next.js · React · Node.js · Express
+**Frameworks** - ASP.NET Core · SignalR · Next.js · React · Node.js · Express · Electron
 
 **Data & hosting** - PostgreSQL · Firebase · Netlify · Vercel · Render
 
